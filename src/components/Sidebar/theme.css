@@ -1,0 +1,24 @@
+/* ================= APP WRAPPER ================= */
+.app {
+  min-height: 100vh;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* ================= DARK THEME ================= */
+.app.dark {
+  background: linear-gradient(180deg, #020617, #020617);
+  color: #e5e7eb;
+}
+
+/* ================= LIGHT THEME ================= */
+.app.light {
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+  color: #020617;
+}
+
+/* ================= MAIN CONTENT ================= */
+.main-content {
+  min-height: 100vh;
+  padding: 32px;
+  transition: background 0.4s ease;
+}

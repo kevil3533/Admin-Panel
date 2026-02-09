@@ -1,0 +1,299 @@
+/* ===================== RESET ===================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===================== ROOT ===================== */
+.dashboard {
+  width: 100%;
+  min-height: 100vh;
+  padding: 32px;
+  background: linear-gradient(180deg, #f8fafc, #eef2ff);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #020617;
+}
+
+/* ===================== HEADER ===================== */
+.dashboard-title {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  margin-bottom: 6px;
+}
+
+.dashboard-subtitle {
+  font-size: 14px;
+  color: #64748b;
+  margin-bottom: 36px;
+}
+
+/* ===================== KPI STRIP ===================== */
+.kpi-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-bottom: 42px;
+}
+
+.kpi-box {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  padding: 22px;
+  border-radius: 18px;
+  color: #ffffff;
+  box-shadow: 0 20px 45px rgba(2, 6, 23, 0.35);
+}
+
+.kpi-box h4 {
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0.75;
+  margin-bottom: 6px;
+}
+
+.kpi-box p {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* ===================== MAIN CARDS ===================== */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 28px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  padding: 26px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+
+  box-shadow:
+    0 25px 55px rgba(2, 6, 23, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.5);
+
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 40px 80px rgba(2, 6, 23, 0.14);
+}
+
+/* ===================== CARD ICON ===================== */
+.card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.card-icon.revenue {
+  background: linear-gradient(135deg, #22c55e, #15803d);
+}
+
+.card-icon.orders {
+  background: linear-gradient(135deg, #6366f1, #4338ca);
+}
+
+.card-icon.users {
+  background: linear-gradient(135deg, #ec4899, #be185d);
+}
+
+.card-icon.products {
+  background: linear-gradient(135deg, #f59e0b, #b45309);
+}
+
+/* ===================== CARD TEXT ===================== */
+.card-info h3 {
+  font-size: 14px;
+  font-weight: 500;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.card-info p {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* ===================== CHARTS ===================== */
+.charts-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 28px;
+}
+
+.chart-container {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: 0 30px 65px rgba(2, 6, 23, 0.08);
+}
+
+.chart-container h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+/* ===================== BOTTOM LAYOUT ===================== */
+.dashboard-bottom {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 28px;
+}
+
+/* ===================== PANELS ===================== */
+.panel {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 22px;
+  box-shadow: 0 30px 65px rgba(2, 6, 23, 0.08);
+}
+
+.panel h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+/* ===================== TABLE ===================== */
+.panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.panel table th {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #64748b;
+}
+
+.panel table th,
+.panel table td {
+  padding: 14px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* ===================== STATUS ===================== */
+.status.delivered {
+  color: #15803d;
+  font-weight: 700;
+}
+
+.status.pending {
+  color: #b45309;
+  font-weight: 700;
+}
+
+.status.cancelled {
+  color: #be123c;
+  font-weight: 700;
+}
+
+/* ===================== PRODUCT LIST ===================== */
+.product-list {
+  list-style: none;
+}
+
+.product-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+/* ===================== SIDE PANELS ===================== */
+.side-panels {
+  display: grid;
+  gap: 28px;
+}
+
+/* ===================== ALERT ===================== */
+.panel.alert {
+  border-left: 5px solid #ef4444;
+}
+
+/* ===================== ACTIVITY ===================== */
+.activity-list {
+  list-style: none;
+}
+
+.activity-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+  color: #334155;
+}
+
+/* ===================== LEFT STACK ===================== */
+.left-panels {
+  display: grid;
+  gap: 28px;
+}
+
+/* ===================== SUMMARY ===================== */
+.summary-panel {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: #ffffff;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.summary-grid div {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 18px;
+  border-radius: 16px;
+}
+
+.summary-grid span {
+  font-size: 13px;
+  opacity: 0.75;
+}
+
+.summary-grid strong {
+  display: block;
+  font-size: 24px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 1024px) {
+  .dashboard-bottom {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .dashboard {
+    padding: 20px;
+  }
+
+  .dashboard-title {
+    font-size: 28px;
+  }
+
+  .charts-grid {
+    grid-template-columns: 1fr;
+  }
+}
